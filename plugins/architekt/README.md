@@ -46,7 +46,9 @@ cd ~/Projekty/Projekt1
 open .
 ```
 
-Ostatnie polecenie otwiera ten folder w Finderze: przeciągnij do niego skany (PDF, JPG). Potem wróć do okna Terminala, wpisz `claude` i napisz „nowy projekt”.
+Ostatnie polecenie otwiera ten folder w Finderze: przeciągnij do niego skany lub projekt budynku (PDF, JPG) i zdjęcia nieruchomości (każda elewacja, otoczenie, sąsiedzi). Potem wróć do okna Terminala, wpisz `claude` i napisz „nowy projekt” razem z **adresem nieruchomości**.
+
+Claude najpierw zbiera dane o miejscu, a dopiero potem rysuje i renderuje: z adresu pobiera granice i wymiary działki, sąsiednie działki i budynki z ewidencji oraz ortofotomapę z geoportalu, poprosi o link do Street View i brakujące zdjęcia, a wynik zapisze w karcie działki (`otoczenie/karta_dzialki.md`). Dzięki temu wizualizacje pokazują budynek na prawdziwej działce, z prawdziwymi sąsiadami.
 
 **Powrót do projektu następnego dnia:** otwórz Terminal i wpisz `cd ~/Projekty/Projekt1`, a potem `claude`. Claude zawsze pracuje w folderze, w którym go uruchomiono, i widzi tylko jego zawartość.
 
@@ -54,6 +56,7 @@ Ostatnie polecenie otwiera ten folder w Finderze: przeciągnij do niego skany (P
 
 Przykłady poleceń:
 
+- „Nowy projekt: Karpacz, ul. Przykładowa 1. Zdjęcia i skany są w folderze.”
 - „Zrób spis arkuszy ze skanu `teczka.pdf`.”
 - „Przerysuj rzut parteru ze strony 66 do DXF i porównaj ze skanem.”
 - „Zbuduj model IFC z rzutów i przekroju.”
@@ -81,7 +84,8 @@ W Claude Code: `/plugin marketplace update claude-architekt-mac`.
 | Skill | Kiedy działa |
 |---|---|
 | `przygotuj-komputer` | instalacja Pythona (uv), bibliotek i Blendera, kontrola GPU (Metal) |
-| `nowy-projekt` | foldery, `CLAUDE.md` z zasadami, `HANDOFF.md`, git |
+| `nowy-projekt` | adres, zdjęcia i projekt na start; foldery, `CLAUDE.md` z zasadami, `HANDOFF.md`, git |
+| `rozpoznanie-dzialki` | z adresu: granice i wymiary działki, sąsiedzi i budynki z ewidencji, ortofoto, Street View, karta działki; bez niej nie ma wizualizacji |
 | `spis-arkuszy` | przegląd skanów, tabela arkuszy |
 | `skan-do-dxf` | przerysowanie rzutu / przekroju / elewacji do DXF, porównanie ze skanem, DWG |
 | `model-ifc` | model IFC4 z rzutów, warianty koncepcji |
