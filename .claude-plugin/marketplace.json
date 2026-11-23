@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "architekt plugin for macOS: building documentation scans → DXF → IFC → Blender renders / Plugin architekt dla macOS: skany dokumentacji → DXF → IFC → wizualizacje w Blenderze",
-    "version": "0.2.1"
+    "version": "0.3.0"
   },
   "plugins": [
     {
       "name": "architekt",
       "source": "./plugins/architekt",
       "description": "Building documentation scans → DXF → IFC model → Blender renders (macOS); prompts in Polish or English. / Skany dokumentacji budynku → DXF → model IFC → wizualizacje w Blenderze (macOS); polecenia po polsku lub po angielsku.",
-      "version": "0.2.1",
+      "version": "0.3.0",
       "category": "productivity"
     }
   ]
