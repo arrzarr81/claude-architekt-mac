@@ -84,7 +84,7 @@ W Claude Code: `/plugin marketplace update claude-architekt-mac`.
 | Skill | Kiedy działa |
 |---|---|
 | `przygotuj-komputer` | instalacja Pythona (uv), bibliotek i Blendera, kontrola GPU (Metal) |
-| `nowy-projekt` | adres, zdjęcia i projekt na start; foldery, `CLAUDE.md` z zasadami, `HANDOFF.md`, git |
+| `nowy-projekt` | adres, zdjęcia i projekt na start; foldery, `AGENTS.md` z zasadami i `CLAUDE.md`, który go wczytuje, `HANDOFF.md`, git |
 | `rozpoznanie-dzialki` | z adresu: granice i wymiary działki, sąsiedzi i budynki z ewidencji, ortofoto, Street View, karta działki; bez niej nie ma wizualizacji |
 | `spis-arkuszy` | przegląd skanów, tabela arkuszy |
 | `skan-do-dxf` | przerysowanie rzutu / przekroju / elewacji do DXF, porównanie ze skanem, DWG |

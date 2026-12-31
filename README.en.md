@@ -86,7 +86,7 @@ In Claude Code: `/plugin marketplace update claude-architekt-mac`.
 | Skill | What it does |
 |---|---|
 | `przygotuj-komputer` | installs Python (uv), libraries and Blender, checks the GPU (Metal) |
-| `nowy-projekt` | address, photos and design up front; folders, `CLAUDE.md` with project rules, `HANDOFF.md`, git |
+| `nowy-projekt` | address, photos and design up front; folders, `AGENTS.md` with project rules and `CLAUDE.md` importing it, `HANDOFF.md`, git |
 | `rozpoznanie-dzialki` | from the address: plot boundaries and dimensions, neighbours and buildings from the land register, orthophoto, Street View, site card; no renders without it |
 | `spis-arkuszy` | reviews scans, list of drawings |
 | `skan-do-dxf` | redraws a plan / section / elevation to DXF, compares with the scan, DWG |
